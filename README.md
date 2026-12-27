@@ -114,6 +114,10 @@ My personal portfolio website showcasing projects, skills, and developer profile
 
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/nitesh710/nitesh710/main/metrics.svg" alt="Nitesh's GitHub Metrics" width="100%" />
+
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nitesh710&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=8B5CF6&icon_color=38BDF8&text_color=CBD5E1&cache_seconds=86400" alt="Nitesh's GitHub Stats" />
-  <img height="165" src="
+  <img width="75%" src="https://streak-stats.demolab.com?user=nitesh710&theme=tokyonight&hide_border=true&background=050816&ring=8B5CF6&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</p>
+
+</div>
