@@ -1,10 +1,10 @@
- <div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:172554,100:6D28D9&height=220&section=header&text=NITESH&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
-# Hey there! 👋 I'm Nitesh
-
-### Full Stack Developer | Building Digital Experiences
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=A78BFA&center=true&vCenter=true&width=720&lines=Hey+there!+%F0%9F%91%8B+I'm+Nitesh;Full+Stack+Developer+%7C+MEAN+Stack;Building+scalable+APIs+%26+AWS+systems;Exploring+AI+automation+%26+clean+UI" alt="Typing SVG" />
+</a>
 
 *Turning ideas into scalable applications, one commit at a time.*
 
@@ -17,14 +17,13 @@
 
 ## 🚀 About Me
 
-I'm a Full Stack Developer passionate about building modern web applications, backend systems, and intelligent digital solutions.
+I'm a Full Stack Developer specializing in building modern web applications, robust backend APIs, and cloud-integrated solutions.
 
-- 💻 Interested in full-stack and backend development.
-- ⚡ Building applications using JavaScript and Node.js.
-- ☁️ Exploring cloud technologies and AWS.
-- 🤖 Interested in AI-powered applications and automation.
-- 🧠 Always learning, experimenting, and improving.
-- 🎯 Focused on clean code, performance, and scalable architecture.
+- 💻 Focused on **Full-Stack & Backend Development** (MEAN Stack).
+- ⚡ Building scalable APIs and services using **JavaScript, Node.js, and Express**.
+- ☁️ Working with cloud infrastructure and **AWS** services (S3, SQS, SES, SNS).
+- 🤖 Exploring **AI-powered applications** and workflow automation.
+- 🎯 Passionate about clean code, performance, and pragmatic engineering.
 
 ---
 
@@ -34,7 +33,7 @@ I'm a Full Stack Developer passionate about building modern web applications, ba
 
 ### Languages & Frameworks
 
-<img src="https://skillicons.dev/icons?i=js,nodejs,express,python,django" />
+<img src="https://skillicons.dev/icons?i=js,nodejs,express,angular,python,django,html,css,bootstrap" />
 
 ### Databases & Cloud
 
@@ -50,64 +49,58 @@ I'm a Full Stack Developer passionate about building modern web applications, ba
 
 ## 💎 Featured Projects
 
-Here are some projects from my GitHub portfolio.
+Here are some key projects from my GitHub portfolio:
 
-<table>
+<table width="100%">
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🍽️ AskMyMenu
-
-A menu-focused application project.
+A smart menu-focused web application designed to streamline browsing and user interaction with structured menu data.
 
 [View Repository →](https://github.com/nitesh710/AskMyMenu)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🤖 MyMenuAgent
-
-An agent-based application project.
+An agent-based application exploring intelligent automation and interactive menu assistance.
 
 [View Repository →](https://github.com/nitesh710/MyMenuAgent)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🧠 ML Titanic API
-
-A machine-learning API project.
+A machine-learning API serving survival predictions built with Python and deployed as a clean REST endpoint.
 
 [View Repository →](https://github.com/nitesh710/ml-titanic-api)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🛒 Ecommerce
-
-An e-commerce application project.
+A full-stack e-commerce platform covering core shopping workflows, product management, and backend APIs.
 
 [View Repository →](https://github.com/nitesh710/ecommerce)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🛍️ Ecommerce App
-
-An additional e-commerce application.
+An iterative e-commerce application expanding on UI/UX flow and modular architecture.
 
 [View Repository →](https://github.com/nitesh710/ecommerce-app)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🌐 My Website
-
-A personal website project.
+My personal portfolio website showcasing projects, skills, and developer profile.
 
 [View Repository →](https://github.com/nitesh710/my_site)
 
@@ -121,40 +114,6 @@ A personal website project.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nitesh710&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=8B5CF6&icon_color=38BDF8&text_color=CBD5E1" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitesh710&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=8B5CF6&text_color=CBD5E1" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=nitesh710&theme=tokyonight&hide_border=true&background=050816&ring=8B5CF6&fire=38BDF8&currStreakLabel=38BDF8" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nitesh710&bg_color=050816&color=38BDF8&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/nitesh710">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
-</a>
-
-<!-- Add your LinkedIn and portfolio links here when available -->
-
-### 💬 Open to learning, collaboration, and building exciting projects!
-
-*Thanks for visiting my profile. Happy Coding! 🚀*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:172554,100:050816&height=120&section=footer" width="100%" />
-
-</div>
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nitesh710&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=8B5CF6&icon_color=38BDF8&text_color=CBD5E1&cache_seconds=86400" alt="Nitesh's GitHub Stats" />
+  <img height="165" src="
