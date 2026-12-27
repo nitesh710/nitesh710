@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:172554,100:6D28D9&height=220&section=header&text=NITESH&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:172554,100:6D28D9&height=220&section=header&text=NITESH%20DEHRIYA&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20NODE.JS%20%E2%80%A2%20AWS%20%E2%80%A2%20MEAN&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=A78BFA&center=true&vCenter=true&width=720&lines=Hey+there!+%F0%9F%91%8B+I'm+Nitesh;Full+Stack+Developer+%7C+MEAN+Stack;Building+scalable+APIs+%26+AWS+systems;Exploring+AI+automation+%26+clean+UI" alt="Typing SVG" />
